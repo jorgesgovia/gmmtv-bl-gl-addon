@@ -1,0 +1,16 @@
+{
+  "name": "gmmtv-bl-gl-addon",
+  "version": "2.0.0",
+  "description": "GMMTV BL and GL Universe",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node build.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
